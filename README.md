@@ -29,7 +29,7 @@
 
 I'm an **AI/ML Engineer** with **5+ years** across enterprise software engineering, Agentic AI, GenAI, LLM evaluation, and ML-driven banking systems. I specialize in **RAG workflows, model-output validation, coding-agent evaluation frameworks, and fraud/risk intelligence**. Currently building AI-enabled systems in financial services — where reliability and responsible AI aren't optional.
 
-- 🏦 **AI Engineer at TCS (Client: U.S. Bank)**, building a **GenAI Product Assistant** for Treasury and Payment Solutions and leading its **AI governance and responsible-AI controls**
+- 🏦 Building a **GenAI Product Assistant** for banking and leading its **AI governance and responsible-AI controls**
 - 🔭 Currently building **GenAI & Agentic AI systems for fraud & risk intelligence** in financial services
 - 🧪 Focused on **LLM evaluation, model-output validation, and responsible AI**
 - 🤝 Open to collaboration on **RAG, agentic workflows, and evaluation frameworks**
