@@ -1,6 +1,7 @@
 // Fails if any image visible in the README doesn't load.
 // Usage: node scripts/check-images.mjs [README.md]
 import { readFile } from "node:fs/promises";
+import { dirname, resolve } from "node:path";
 import { setTimeout as sleep } from "node:timers/promises";
 import { pathToFileURL } from "node:url";
 
@@ -10,6 +11,15 @@ export function imageUrls(markdown) {
   const html = [...visible.matchAll(/<img\b[^>]*?\ssrc="([^"]+)"/g)];
   const md = [...visible.matchAll(/!\[[^\]]*\]\(([^)\s]+)\)/g)];
   return [...new Set([...html, ...md].map((m) => m[1].replaceAll("&amp;", "&")))];
+}
+
+/** Checks an SVG stored in this repo: it must exist and really be an SVG. */
+export async function checkLocalImage(path) {
+  try {
+    return (await readFile(path, "utf8")).startsWith("<svg") ? null : "not an SVG file";
+  } catch (error) {
+    return error.message;
+  }
 }
 
 /** Returns null when the image loads, or the reason it doesn't. */
@@ -31,12 +41,15 @@ export async function checkImage(url, { fetchImpl = fetch, attempts = 3, delayMs
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const urls = imageUrls(await readFile(process.argv[2] ?? "README.md", "utf8"));
+  const readme = process.argv[2] ?? "README.md";
+  const urls = imageUrls(await readFile(readme, "utf8"));
   const queue = [...urls];
   const broken = [];
   const worker = async () => {
     for (let url; (url = queue.shift()); ) {
-      const problem = await checkImage(url);
+      const problem = await (url.startsWith("https://")
+        ? checkImage(url)
+        : checkLocalImage(resolve(dirname(readme), url)));
       if (problem) broken.push(`${problem}: ${url}`);
     }
   };

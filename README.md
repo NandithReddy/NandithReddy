@@ -29,6 +29,7 @@
 
 I'm an **AI/ML Engineer** with **5+ years** across enterprise software engineering, Agentic AI, GenAI, LLM evaluation, and ML-driven banking systems. I specialize in **RAG workflows, model-output validation, coding-agent evaluation frameworks, and fraud/risk intelligence**. Currently building AI-enabled systems in financial services — where reliability and responsible AI aren't optional.
 
+- 🏦 **AI Engineer at TCS (Client: U.S. Bank)**, building a **GenAI Product Assistant** for Treasury and Payment Solutions and leading its **AI governance and responsible-AI controls**
 - 🔭 Currently building **GenAI & Agentic AI systems for fraud & risk intelligence** in financial services
 - 🧪 Focused on **LLM evaluation, model-output validation, and responsible AI**
 - 🤝 Open to collaboration on **RAG, agentic workflows, and evaluation frameworks**
@@ -59,7 +60,7 @@ I'm an **AI/ML Engineer** with **5+ years** across enterprise software engineeri
 ![LangGraph](https://img.shields.io/badge/LangGraph-0B1E3F?style=for-the-badge&logoColor=white)
 ![LlamaIndex](https://img.shields.io/badge/LlamaIndex-0B1E3F?style=for-the-badge&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-0B1E3F?style=for-the-badge&logo=huggingface&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-0B1E3F?style=for-the-badge&logo=openai&logoColor=white)
+![OpenAI](assets/badges/openai.svg)
 ![RAG](https://img.shields.io/badge/RAG-0B1E3F?style=for-the-badge&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-0B1E3F?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-0B1E3F?style=for-the-badge&logo=tensorflow&logoColor=white)
@@ -67,9 +68,9 @@ I'm an **AI/ML Engineer** with **5+ years** across enterprise software engineeri
 
 **AI Platforms**
 
-![AWS Bedrock](https://img.shields.io/badge/AWS%20Bedrock-0B1E3F?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Amazon SageMaker](https://img.shields.io/badge/Amazon%20SageMaker-0B1E3F?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Azure OpenAI](https://img.shields.io/badge/Azure%20OpenAI-0B1E3F?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![AWS Bedrock](assets/badges/aws-bedrock.svg)
+![Amazon SageMaker](assets/badges/amazon-sagemaker.svg)
+![Azure OpenAI](assets/badges/azure-openai.svg)
 
 **Backend**
 
@@ -94,12 +95,12 @@ I'm an **AI/ML Engineer** with **5+ years** across enterprise software engineeri
 ![MongoDB](https://img.shields.io/badge/MongoDB-0B1E3F?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-0B1E3F?style=for-the-badge&logo=redis&logoColor=white)
 ![Snowflake](https://img.shields.io/badge/Snowflake-0B1E3F?style=for-the-badge&logo=snowflake&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-0B1E3F?style=for-the-badge&logo=oracle&logoColor=white)
+![Oracle](assets/badges/oracle.svg)
 
 **Cloud & DevOps**
 
-![AWS](https://img.shields.io/badge/AWS-0B1E3F?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0B1E3F?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![AWS](assets/badges/aws.svg)
+![Azure](assets/badges/azure.svg)
 ![GCP](https://img.shields.io/badge/GCP-0B1E3F?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-0B1E3F?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-0B1E3F?style=for-the-badge&logo=kubernetes&logoColor=white)
@@ -170,6 +171,12 @@ I'm an **AI/ML Engineer** with **5+ years** across enterprise software engineeri
 
 <div align="center">
 
+<a href="https://nandith-reddy.vercel.app">
+  <img src="assets/badges/portfolio.svg" alt="Portfolio" />
+</a>
+<a href="https://www.linkedin.com/in/nandith-reddy-355708245">
+  <img src="assets/badges/linkedin.svg" alt="LinkedIn" />
+</a>
 <a href="mailto:NandithReddy.NR@gmail.com">
   <img src="https://img.shields.io/badge/NandithReddy.NR@gmail.com-0B1E3F?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email" />
 </a>

@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { test } from "node:test";
-import { checkImage, imageUrls } from "../scripts/check-images.mjs";
+import { checkImage, checkLocalImage, imageUrls } from "../scripts/check-images.mjs";
 
 const reply = (status, type) => async () => new Response("x", { status, headers: { "content-type": type } });
 const fast = { attempts: 2, delayMs: 0 };
@@ -42,4 +42,26 @@ test("README shows the current location and the self-hosted graph", async () => 
   assert.ok(urls.some((u) => u.includes("Cincinnati")));
   assert.ok(urls.some((u) => u.endsWith("/output/activity-graph.svg")));
   assert.ok(!urls.some((u) => u.includes("github-readme-activity-graph")));
+});
+
+test("images stored in the repo exist, and their badges have a logo", async () => {
+  const root = new URL("../", import.meta.url);
+  const local = imageUrls(await readFile(new URL("README.md", root), "utf8")).filter((u) => !u.startsWith("https://"));
+  assert.ok(local.length > 0);
+  for (const path of local) {
+    assert.equal(await checkLocalImage(new URL(path, root)), null, path);
+    assert.match(await readFile(new URL(path, root), "utf8"), /<image /, `${path} has no logo`);
+  }
+  assert.match(await checkLocalImage(new URL("assets/missing.svg", root)), /ENOENT/);
+});
+
+test("README links to the portfolio, LinkedIn and email", async () => {
+  const readme = await readFile(new URL("../README.md", import.meta.url), "utf8");
+  for (const href of [
+    "https://nandith-reddy.vercel.app",
+    "https://www.linkedin.com/in/nandith-reddy-355708245",
+    "mailto:NandithReddy.NR@gmail.com",
+  ]) {
+    assert.ok(readme.includes(`<a href="${href}">`), href);
+  }
 });
