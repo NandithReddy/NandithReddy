@@ -13,7 +13,7 @@
 
 <!-- Location + profile views -->
 <p>
-  <img src="https://img.shields.io/badge/📍%20Eden%20Prairie,%20MN%20·%20USA-0B1E3F?style=for-the-badge" alt="Location" />
+  <img src="https://img.shields.io/badge/📍%20Cincinnati,%20OH%20·%20USA-0B1E3F?style=for-the-badge" alt="Location" />
   <img src="https://komarev.com/ghpvc/?username=NandithReddy&label=Profile%20Views&color=0B1E3F&style=for-the-badge" alt="Profile views" />
 </p>
 
