@@ -138,13 +138,13 @@ I'm an **AI/ML Engineer** with **5+ years** across enterprise software engineeri
 </div>
 
 <!-- ============================================================= -->
-<!-- ACTIVITY GRAPH — navy area chart (KEPT)                        -->
-<!-- Heads-up: this draws in once on load; there is no static       -->
-<!-- toggle for it. One-time, subtle — not a looping animation.     -->
+<!-- ACTIVITY GRAPH — drawn by scripts/activity-graph.mjs and       -->
+<!-- refreshed daily by .github/workflows/profile.yml, which        -->
+<!-- publishes it to the "output" branch.                           -->
 <!-- ============================================================= -->
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=NandithReddy&bg_color=0B1E3F&color=22D3EE&line=3B82F6&point=22D3EE&area=true&area_color=1E5FA8&hide_border=true&custom_title=Contribution%20Activity" alt="Activity graph" />
+<img width="100%" src="https://raw.githubusercontent.com/NandithReddy/NandithReddy/output/activity-graph.svg" alt="Activity graph" />
 
 </div>
 
